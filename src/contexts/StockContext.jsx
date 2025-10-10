@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { AuthContext } from './AuthContext.jsx'
-import { getAllUsers, getHistory, getStocks, recordHistoryPoint, saveAllUsers, saveStocks, upsertUser } from '../utils/storage.js'
+import { getAllUsers, getHistory, getStocks, recordHistoryPoint, saveAllUsers, saveStocks, upsertUser, setCurrentUser } from '../utils/storage.js'
 import stocksSeed from '../data/stocks.json'
 
 export const StockContext = createContext(null)
@@ -86,6 +86,7 @@ export function StockProvider({ children }) {
 
     setUser(newUser)
     upsertUser(newUser)
+    setCurrentUser(newUser)
     return { ok: true }
   }
 
@@ -110,6 +111,7 @@ export function StockProvider({ children }) {
     newUser.portfolio = p
     setUser(newUser)
     upsertUser(newUser)
+    setCurrentUser(newUser)
     return { ok: true }
   }
 
