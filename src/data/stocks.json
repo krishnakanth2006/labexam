@@ -1,0 +1,12 @@
+[
+  { "symbol": "TCS", "name": "Tata Consultancy Services", "price": 3800 },
+  { "symbol": "INFY", "name": "Infosys", "price": 1600 },
+  { "symbol": "RELIANCE", "name": "Reliance Industries", "price": 2600 },
+  { "symbol": "HDFCBANK", "name": "HDFC Bank", "price": 1500 },
+  { "symbol": "ICICIBANK", "name": "ICICI Bank", "price": 1100 },
+  { "symbol": "SBIN", "name": "State Bank of India", "price": 780 },
+  { "symbol": "TATAMOTORS", "name": "Tata Motors", "price": 1050 },
+  { "symbol": "HINDUNILVR", "name": "Hindustan Unilever", "price": 2500 },
+  { "symbol": "AXISBANK", "name": "Axis Bank", "price": 1040 },
+  { "symbol": "MARUTI", "name": "Maruti Suzuki", "price": 11000 }
+]

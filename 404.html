@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting...</title>
+    <meta http-equiv="refresh" content="0;url=/" />
+  </head>
+  <body>
+    <script>
+      // Single Page Apps for GitHub Pages
+      // https://github.com/rafgraph/spa-github-pages
+      (function(l) {
+        var pathSegmentsToKeep = 0; // keep root
+        var l2 = l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') + '/'
+          + l.pathname.split('/').slice(1, 1 + pathSegmentsToKeep).join('/') + '/index.html'
+          + (l.search ? l.search.replace(/&?\/_=\d+/, '') : '')
+          + (l.hash || '');
+        window.location.replace(l2);
+      })(window.location);
+    </script>
+    <a href="/">Click here to go back to the app</a>.
+  </body>
+</html>
